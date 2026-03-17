@@ -21,7 +21,9 @@
     gap: 30px;
     text-align: center;
     margin: 20px 0px;
-    overflow: scroll;
+    padding: 10px 10px;
+    overflow-x: scroll;
+    overflow-y: visible;
 }
 
 .explore-menu-list::-webkit-scrollbar{
@@ -33,7 +35,12 @@
     min-width: 80px;
     cursor: pointer;
     border-radius: 50%;
-    transition: 0.2s;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.explore-menu-list-item img:hover{
+    transform: scale(1.18);
 }
 
 .explore-menu-list-item p{
